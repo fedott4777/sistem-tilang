@@ -7,10 +7,16 @@ use Illuminate\Database\Eloquent\Model;
 class Violation extends Model
 {
     protected $fillable = [
-        'user_id', 'nama_pelanggar', 'nik', 'no_polisi',
-        'jenis_kendaraan', 'jenis_pelanggaran', 'tanggal_kejadian',
-        'lokasi', 'foto_bukti', 'denda', 'status', 'keterangan'
-    ];
+    'nama_pelanggar',
+    'no_polisi',
+    'jenis_pelanggaran',
+    'tanggal_kejadian',
+    'lokasi',
+    'denda',
+    'status',
+    'foto_bukti',
+    // hapus: 'user_id', 'nik', 'jenis_kendaraan', 'keterangan'
+];
 
     public function user()
     {

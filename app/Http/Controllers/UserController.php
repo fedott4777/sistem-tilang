@@ -19,7 +19,7 @@ class UserController extends Controller
             'name'     => 'required|string|max:255',
             'email'    => 'required|email|unique:users',
             'password' => 'required|min:6',
-            'role'     => 'required|in:admin,petugas',
+            'role'     => 'required|in:petugas',
         ]);
 
         $user = User::create([
@@ -45,7 +45,7 @@ class UserController extends Controller
         $request->validate([
             'name'  => 'sometimes|string|max:255',
             'email' => 'sometimes|email|unique:users,email,' . $id,
-            'role'  => 'sometimes|in:admin,petugas',
+            'role'  => 'sometimes|in:petugas',
         ]);
 
         if ($request->password) {
